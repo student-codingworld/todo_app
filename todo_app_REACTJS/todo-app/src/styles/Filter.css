@@ -1,0 +1,36 @@
+
+.filter-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.filter-container button {
+  margin: 0 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background-color: transparent;
+  color: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-container button:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.filter-container button.active {
+  border-color: var(--primary-color-light);
+  color: var(--primary-color-light);
+}
+
+body[data-theme='dark'] .filter-container button.active {
+  border-color: var(--primary-color-dark);
+  color: var(--primary-color-dark);
+}
+
+body[data-theme='dark'] .filter-container button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}

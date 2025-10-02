@@ -1,0 +1,19 @@
+
+.task-counter {
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: var(--card-bg-light);
+  border-radius: 4px;
+  box-shadow: var(--shadow-light);
+}
+
+body[data-theme='dark'] .task-counter {
+    background-color: var(--card-bg-dark);
+    box-shadow: var(--shadow-dark);
+}
+
+.task-counter span {
+  font-weight: bold;
+}

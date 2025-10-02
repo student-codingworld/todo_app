@@ -1,0 +1,69 @@
+
+:root {
+  --background-color-light: #f8f9fa;
+  --text-color-light: #212529;
+  --primary-color-light: #007bff;
+  --card-bg-light: #ffffff;
+  --shadow-light: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  --background-color-dark: #121212;
+  --text-color-dark: #e0e0e0;
+  --primary-color-dark: #bb86fc;
+  --card-bg-dark: #1e1e1e;
+  --shadow-dark: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body[data-theme='light'] {
+  background-color: var(--background-color-light);
+  color: var(--text-color-light);
+}
+
+body[data-theme='dark'] {
+  background-color: var(--background-color-dark);
+  color: var(--text-color-dark);
+}
+
+.App {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.empty-message {
+  font-style: italic;
+  margin-top: 2rem;
+  opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+  .App {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
